@@ -1,0 +1,20 @@
+# environment and downloaded binaries (install.bat recreates them)
+venv/
+models/
+bin/
+__pycache__/
+*.pyc
+
+# your own data
+output/
+downloads/
+work/
+logs/
+history.json
+history.json.tmp
+settings.json
+*.lnk
+_backup_*/
+
+# test files made by test/make_test_audio.py
+test/*.wav

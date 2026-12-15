@@ -1,0 +1,14 @@
+# PyTorch is installed by install.bat first (CUDA 12.4 build when an NVIDIA GPU is found, otherwise CPU).
+numpy>=2.0,<2.3
+soundfile>=0.12
+soxr>=0.3
+librosa>=0.10
+pyyaml>=6
+einops>=0.7
+rotary-embedding-torch>=0.5
+tqdm>=4.60
+packaging
+PySide6>=6.7
+yt-dlp
+yt-dlp-ejs
+deno
